@@ -1,0 +1,4 @@
+/* Minimal custom touches */
+.card img { object-fit: cover; height: 180px; }
+.badge-eco { background: #e6f7ec; color: #167a3d; border: 1px solid #bfe7cd; }
+.badge-trusted { background: #e8f0ff; color: #1f46a3; border: 1px solid #cddafe; }
